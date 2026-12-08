@@ -30,3 +30,7 @@ Do not commit private, restricted, or confidential data.
 4. Retain the 36 missing `value` and `weekly_rate` entries as `NaN` (without zero-imputation) and export to `data/flu_cleaned.csv`.
 5. Construct autoregressive lag features (`lag_1`–`lag_4`), `rolling_mean_4`, `weekly_change`, and cyclical seasonal terms (`season_sin`, `season_cos`), then drop rows with missing lags/targets and the incomplete 2026–27 season (`week >= 2026-10-01`) to produce the 11,891 complete modeling observations.
 
+## Environment & Dependencies
+* **Python:** 3.10+
+* **Required Packages:** `pandas`, `numpy`, `matplotlib`, `scikit-learn` (`pip install pandas numpy matplotlib scikit-learn`)
+* **Where to Run:** Run `notebook.ipynb` from the **repository root directory** (`project_template/`) so relative paths (`data/...`) resolve properly.
