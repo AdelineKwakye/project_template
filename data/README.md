@@ -1,23 +1,11 @@
 # Project data
 
-Place the data needed to reproduce the project analysis in this directory when
-file size, licensing, and privacy requirements allow it.
-
-For any data that cannot be committed, document:
-
-- the original provider and source URL;
-- the date and method of access;
-- the exact files or records used; and
-- the steps needed to recreate the analytic data.
-
-Do not commit private, restricted, or confidential data.
-
 
 ## Data 
 * **Provider:** Centers for Disease Control and Prevention (CDC) — FluSight Forecast Hub (National Healthcare Safety Network Hospital Respiratory Data)
 * **Source Repository:** https://github.com/cdcepi/FluSight-forecast-hub
 * **Direct Source File URL:** https://github.com/cdcepi/FluSight-forecast-hub/blob/main/target-data/target-hospital-admissions.csv
-* **Date & Method of Access:** Downloaded directly via CSV URL on November 9, 2026
+* **Date & Method of Access:** Downloaded CSV URL on November 9, 2026
 
 ## Repository Data Files
 * **Raw Dataset:** `data/target-hospital-admissions.csv`
