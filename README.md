@@ -17,6 +17,9 @@ Fork this repository once for your team and use the fork as the single record of
 ├── final_report.docx
 └── data/
     └── README.md
+    └── flu_cleaned.csv
+    └── predictions.csv
+    └── target-hospital-admissions.csv
 ```
 
 - `notebook.ipynb` is the primary notebook. It runs from beginning to end
@@ -35,6 +38,11 @@ Fork this repository once for your team and use the fork as the single record of
    descriptive Git commits.
 5. Complete `final_report.docx` from the included template and keep it in the
    repository.
+
+## Environment & Dependencies
+* **Python:** 3.10+
+* **Required Packages:** `pandas`, `numpy`, `matplotlib`, `scikit-learn` (`pip install pandas numpy matplotlib scikit-learn`)
+* **Where to Run:** Run `notebook.ipynb` from the **repository root directory** (`project_template/`) so relative paths (`data/...`) resolve properly.
 
 ## Before submission
 
